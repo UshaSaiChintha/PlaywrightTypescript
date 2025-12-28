@@ -1,0 +1,834 @@
+{
+  "config": {
+    "configFile": "/Users/ushasaichintha/Documents/PlaywrightTypescript/playwright.config.ts",
+    "rootDir": "/Users/ushasaichintha/Documents/PlaywrightTypescript/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 3
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "html",
+        {
+          "open": "always",
+          "outputFolder": "html-report"
+        }
+      ],
+      [
+        "list",
+        null
+      ],
+      [
+        "line",
+        null
+      ],
+      [
+        "dot",
+        null
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "junit-report.xml"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "json-report.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "/Users/ushasaichintha/Documents/PlaywrightTypescript/test-results",
+        "repeatEach": 1,
+        "retries": 3,
+        "metadata": {
+          "actualWorkers": 3
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/Users/ushasaichintha/Documents/PlaywrightTypescript/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ushasaichintha/Documents/PlaywrightTypescript/test-results",
+        "repeatEach": 1,
+        "retries": 3,
+        "metadata": {
+          "actualWorkers": 3
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "/Users/ushasaichintha/Documents/PlaywrightTypescript/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.57.0",
+    "workers": 3,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "firstTest.spec.ts",
+      "file": "firstTest.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "title",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-12-27T13:35:26.433Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2d97cacf9e08b8e15aba-053f73364be11aac89f0",
+          "file": "firstTest.spec.ts",
+          "line": 4,
+          "column": 5
+        },
+        {
+          "title": "Verify page title",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3594,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "My Shop\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-12-27T13:35:26.441Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2d97cacf9e08b8e15aba-4952c5f7fb6a23f8c9a8",
+          "file": "firstTest.spec.ts",
+          "line": 22,
+          "column": 5
+        },
+        {
+          "title": "Verify URL",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 3572,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "http://www.automationpractice.pl/index.php\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-12-27T13:35:26.434Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2d97cacf9e08b8e15aba-64ef8a3c606836c1ef65",
+          "file": "firstTest.spec.ts",
+          "line": 32,
+          "column": 5
+        },
+        {
+          "title": "Verify URL fail",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 13647,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/automationice/\u001b[39m\nReceived string:  \u001b[31m\"http://www.automationpractice.pl/index.php\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    14 × unexpected value \"http://www.automationpractice.pl/index.php\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/automationice/\u001b[39m\nReceived string:  \u001b[31m\"http://www.automationpractice.pl/index.php\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    14 × unexpected value \"http://www.automationpractice.pl/index.php\"\u001b[22m\n\n    at /Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts:49:24",
+                    "location": {
+                      "file": "/Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts",
+                      "column": 24,
+                      "line": 49
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 47 |\u001b[39m     console\u001b[33m.\u001b[39mlog(url)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 49 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/automationice/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 50 |\u001b[39m })\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts",
+                        "column": 24,
+                        "line": 49
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/automationice/\u001b[39m\nReceived string:  \u001b[31m\"http://www.automationpractice.pl/index.php\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    14 × unexpected value \"http://www.automationpractice.pl/index.php\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 47 |\u001b[39m     console\u001b[33m.\u001b[39mlog(url)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 49 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/automationice/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 50 |\u001b[39m })\u001b[0m\n\u001b[2m    at /Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts:49:24\u001b[22m"
+                    }
+                  ],
+                  "stdout": [
+                    {
+                      "text": "http://www.automationpractice.pl/index.php\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-12-27T13:35:26.449Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/Users/ushasaichintha/Documents/PlaywrightTypescript/test-results/firstTest-Verify-URL-fail-chromium/test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/Users/ushasaichintha/Documents/PlaywrightTypescript/test-results/firstTest-Verify-URL-fail-chromium/video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/ushasaichintha/Documents/PlaywrightTypescript/test-results/firstTest-Verify-URL-fail-chromium/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts",
+                    "column": 24,
+                    "line": 49
+                  }
+                },
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 13093,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/automationice/\u001b[39m\nReceived string:  \u001b[31m\"http://www.automationpractice.pl/index.php\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    14 × unexpected value \"http://www.automationpractice.pl/index.php\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/automationice/\u001b[39m\nReceived string:  \u001b[31m\"http://www.automationpractice.pl/index.php\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    14 × unexpected value \"http://www.automationpractice.pl/index.php\"\u001b[22m\n\n    at /Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts:49:24",
+                    "location": {
+                      "file": "/Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts",
+                      "column": 24,
+                      "line": 49
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 47 |\u001b[39m     console\u001b[33m.\u001b[39mlog(url)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 49 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/automationice/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 50 |\u001b[39m })\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts",
+                        "column": 24,
+                        "line": 49
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/automationice/\u001b[39m\nReceived string:  \u001b[31m\"http://www.automationpractice.pl/index.php\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    14 × unexpected value \"http://www.automationpractice.pl/index.php\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 47 |\u001b[39m     console\u001b[33m.\u001b[39mlog(url)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 49 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/automationice/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 50 |\u001b[39m })\u001b[0m\n\u001b[2m    at /Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts:49:24\u001b[22m"
+                    }
+                  ],
+                  "stdout": [
+                    {
+                      "text": "http://www.automationpractice.pl/index.php\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 1,
+                  "startTime": "2025-12-27T13:35:41.060Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/Users/ushasaichintha/Documents/PlaywrightTypescript/test-results/firstTest-Verify-URL-fail-chromium-retry1/test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/Users/ushasaichintha/Documents/PlaywrightTypescript/test-results/firstTest-Verify-URL-fail-chromium-retry1/video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/ushasaichintha/Documents/PlaywrightTypescript/test-results/firstTest-Verify-URL-fail-chromium-retry1/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts",
+                    "column": 24,
+                    "line": 49
+                  }
+                },
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 13025,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/automationice/\u001b[39m\nReceived string:  \u001b[31m\"http://www.automationpractice.pl/index.php\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    14 × unexpected value \"http://www.automationpractice.pl/index.php\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/automationice/\u001b[39m\nReceived string:  \u001b[31m\"http://www.automationpractice.pl/index.php\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    14 × unexpected value \"http://www.automationpractice.pl/index.php\"\u001b[22m\n\n    at /Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts:49:24",
+                    "location": {
+                      "file": "/Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts",
+                      "column": 24,
+                      "line": 49
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 47 |\u001b[39m     console\u001b[33m.\u001b[39mlog(url)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 49 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/automationice/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 50 |\u001b[39m })\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts",
+                        "column": 24,
+                        "line": 49
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/automationice/\u001b[39m\nReceived string:  \u001b[31m\"http://www.automationpractice.pl/index.php\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    14 × unexpected value \"http://www.automationpractice.pl/index.php\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 47 |\u001b[39m     console\u001b[33m.\u001b[39mlog(url)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 49 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/automationice/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 50 |\u001b[39m })\u001b[0m\n\u001b[2m    at /Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts:49:24\u001b[22m"
+                    }
+                  ],
+                  "stdout": [
+                    {
+                      "text": "http://www.automationpractice.pl/index.php\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 2,
+                  "startTime": "2025-12-27T13:35:54.772Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/Users/ushasaichintha/Documents/PlaywrightTypescript/test-results/firstTest-Verify-URL-fail-chromium-retry2/test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/Users/ushasaichintha/Documents/PlaywrightTypescript/test-results/firstTest-Verify-URL-fail-chromium-retry2/video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/ushasaichintha/Documents/PlaywrightTypescript/test-results/firstTest-Verify-URL-fail-chromium-retry2/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts",
+                    "column": 24,
+                    "line": 49
+                  }
+                },
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 13185,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/automationice/\u001b[39m\nReceived string:  \u001b[31m\"http://www.automationpractice.pl/index.php\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    14 × unexpected value \"http://www.automationpractice.pl/index.php\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/automationice/\u001b[39m\nReceived string:  \u001b[31m\"http://www.automationpractice.pl/index.php\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    14 × unexpected value \"http://www.automationpractice.pl/index.php\"\u001b[22m\n\n    at /Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts:49:24",
+                    "location": {
+                      "file": "/Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts",
+                      "column": 24,
+                      "line": 49
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 47 |\u001b[39m     console\u001b[33m.\u001b[39mlog(url)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 49 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/automationice/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 50 |\u001b[39m })\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts",
+                        "column": 24,
+                        "line": 49
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/automationice/\u001b[39m\nReceived string:  \u001b[31m\"http://www.automationpractice.pl/index.php\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    14 × unexpected value \"http://www.automationpractice.pl/index.php\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 47 |\u001b[39m     console\u001b[33m.\u001b[39mlog(url)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 49 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/automationice/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 50 |\u001b[39m })\u001b[0m\n\u001b[2m    at /Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts:49:24\u001b[22m"
+                    }
+                  ],
+                  "stdout": [
+                    {
+                      "text": "http://www.automationpractice.pl/index.php\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 3,
+                  "startTime": "2025-12-27T13:36:08.327Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/Users/ushasaichintha/Documents/PlaywrightTypescript/test-results/firstTest-Verify-URL-fail-chromium-retry3/test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/Users/ushasaichintha/Documents/PlaywrightTypescript/test-results/firstTest-Verify-URL-fail-chromium-retry3/video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/ushasaichintha/Documents/PlaywrightTypescript/test-results/firstTest-Verify-URL-fail-chromium-retry3/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts",
+                    "column": 24,
+                    "line": 49
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "2d97cacf9e08b8e15aba-97514fad976ec931d287",
+          "file": "firstTest.spec.ts",
+          "line": 42,
+          "column": 5
+        },
+        {
+          "title": "title",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-12-27T13:35:30.861Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2d97cacf9e08b8e15aba-1a3362656b7bc1b3f1b6",
+          "file": "firstTest.spec.ts",
+          "line": 4,
+          "column": 5
+        },
+        {
+          "title": "Verify page title",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3552,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "My Shop\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-12-27T13:35:30.870Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2d97cacf9e08b8e15aba-fdc5ecd524c274c1b111",
+          "file": "firstTest.spec.ts",
+          "line": 22,
+          "column": 5
+        },
+        {
+          "title": "Verify URL",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3111,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "http://www.automationpractice.pl/index.php\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-12-27T13:35:35.336Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "2d97cacf9e08b8e15aba-0c2c3c20abd2c70131ec",
+          "file": "firstTest.spec.ts",
+          "line": 32,
+          "column": 5
+        },
+        {
+          "title": "Verify URL fail",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 1,
+                  "status": "failed",
+                  "duration": 13058,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/automationice/\u001b[39m\nReceived string:  \u001b[31m\"http://www.automationpractice.pl/index.php\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    14 × unexpected value \"http://www.automationpractice.pl/index.php\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/automationice/\u001b[39m\nReceived string:  \u001b[31m\"http://www.automationpractice.pl/index.php\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    14 × unexpected value \"http://www.automationpractice.pl/index.php\"\u001b[22m\n\n    at /Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts:49:24",
+                    "location": {
+                      "file": "/Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts",
+                      "column": 24,
+                      "line": 49
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 47 |\u001b[39m     console\u001b[33m.\u001b[39mlog(url)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 49 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/automationice/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 50 |\u001b[39m })\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts",
+                        "column": 24,
+                        "line": 49
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/automationice/\u001b[39m\nReceived string:  \u001b[31m\"http://www.automationpractice.pl/index.php\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    14 × unexpected value \"http://www.automationpractice.pl/index.php\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 47 |\u001b[39m     console\u001b[33m.\u001b[39mlog(url)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 49 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/automationice/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 50 |\u001b[39m })\u001b[0m\n\u001b[2m    at /Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts:49:24\u001b[22m"
+                    }
+                  ],
+                  "stdout": [
+                    {
+                      "text": "http://www.automationpractice.pl/index.php\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2025-12-27T13:35:38.454Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/Users/ushasaichintha/Documents/PlaywrightTypescript/test-results/firstTest-Verify-URL-fail-firefox/test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/Users/ushasaichintha/Documents/PlaywrightTypescript/test-results/firstTest-Verify-URL-fail-firefox/video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/ushasaichintha/Documents/PlaywrightTypescript/test-results/firstTest-Verify-URL-fail-firefox/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts",
+                    "column": 24,
+                    "line": 49
+                  }
+                },
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "failed",
+                  "duration": 13654,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/automationice/\u001b[39m\nReceived string:  \u001b[31m\"http://www.automationpractice.pl/index.php\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    14 × unexpected value \"http://www.automationpractice.pl/index.php\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/automationice/\u001b[39m\nReceived string:  \u001b[31m\"http://www.automationpractice.pl/index.php\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    14 × unexpected value \"http://www.automationpractice.pl/index.php\"\u001b[22m\n\n    at /Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts:49:24",
+                    "location": {
+                      "file": "/Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts",
+                      "column": 24,
+                      "line": 49
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 47 |\u001b[39m     console\u001b[33m.\u001b[39mlog(url)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 49 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/automationice/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 50 |\u001b[39m })\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts",
+                        "column": 24,
+                        "line": 49
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/automationice/\u001b[39m\nReceived string:  \u001b[31m\"http://www.automationpractice.pl/index.php\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    14 × unexpected value \"http://www.automationpractice.pl/index.php\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 47 |\u001b[39m     console\u001b[33m.\u001b[39mlog(url)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 49 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/automationice/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 50 |\u001b[39m })\u001b[0m\n\u001b[2m    at /Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts:49:24\u001b[22m"
+                    }
+                  ],
+                  "stdout": [
+                    {
+                      "text": "http://www.automationpractice.pl/index.php\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 1,
+                  "startTime": "2025-12-27T13:35:52.191Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/Users/ushasaichintha/Documents/PlaywrightTypescript/test-results/firstTest-Verify-URL-fail-firefox-retry1/test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/Users/ushasaichintha/Documents/PlaywrightTypescript/test-results/firstTest-Verify-URL-fail-firefox-retry1/video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/ushasaichintha/Documents/PlaywrightTypescript/test-results/firstTest-Verify-URL-fail-firefox-retry1/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts",
+                    "column": 24,
+                    "line": 49
+                  }
+                },
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 1,
+                  "status": "failed",
+                  "duration": 13636,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/automationice/\u001b[39m\nReceived string:  \u001b[31m\"http://www.automationpractice.pl/index.php\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    14 × unexpected value \"http://www.automationpractice.pl/index.php\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/automationice/\u001b[39m\nReceived string:  \u001b[31m\"http://www.automationpractice.pl/index.php\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    14 × unexpected value \"http://www.automationpractice.pl/index.php\"\u001b[22m\n\n    at /Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts:49:24",
+                    "location": {
+                      "file": "/Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts",
+                      "column": 24,
+                      "line": 49
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 47 |\u001b[39m     console\u001b[33m.\u001b[39mlog(url)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 49 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/automationice/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 50 |\u001b[39m })\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts",
+                        "column": 24,
+                        "line": 49
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/automationice/\u001b[39m\nReceived string:  \u001b[31m\"http://www.automationpractice.pl/index.php\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    14 × unexpected value \"http://www.automationpractice.pl/index.php\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 47 |\u001b[39m     console\u001b[33m.\u001b[39mlog(url)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 49 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/automationice/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 50 |\u001b[39m })\u001b[0m\n\u001b[2m    at /Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts:49:24\u001b[22m"
+                    }
+                  ],
+                  "stdout": [
+                    {
+                      "text": "http://www.automationpractice.pl/index.php\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 2,
+                  "startTime": "2025-12-27T13:36:07.407Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/Users/ushasaichintha/Documents/PlaywrightTypescript/test-results/firstTest-Verify-URL-fail-firefox-retry2/test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/Users/ushasaichintha/Documents/PlaywrightTypescript/test-results/firstTest-Verify-URL-fail-firefox-retry2/video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/ushasaichintha/Documents/PlaywrightTypescript/test-results/firstTest-Verify-URL-fail-firefox-retry2/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts",
+                    "column": 24,
+                    "line": 49
+                  }
+                },
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 13848,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/automationice/\u001b[39m\nReceived string:  \u001b[31m\"http://www.automationpractice.pl/index.php\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    14 × unexpected value \"http://www.automationpractice.pl/index.php\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/automationice/\u001b[39m\nReceived string:  \u001b[31m\"http://www.automationpractice.pl/index.php\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    14 × unexpected value \"http://www.automationpractice.pl/index.php\"\u001b[22m\n\n    at /Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts:49:24",
+                    "location": {
+                      "file": "/Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts",
+                      "column": 24,
+                      "line": 49
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 47 |\u001b[39m     console\u001b[33m.\u001b[39mlog(url)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 49 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/automationice/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 50 |\u001b[39m })\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts",
+                        "column": 24,
+                        "line": 49
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/automationice/\u001b[39m\nReceived string:  \u001b[31m\"http://www.automationpractice.pl/index.php\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 10000ms\u001b[22m\n\u001b[2m    14 × unexpected value \"http://www.automationpractice.pl/index.php\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 47 |\u001b[39m     console\u001b[33m.\u001b[39mlog(url)\u001b[33m;\u001b[39m\n \u001b[90m 48 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 49 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/automationice/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 50 |\u001b[39m })\u001b[0m\n\u001b[2m    at /Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts:49:24\u001b[22m"
+                    }
+                  ],
+                  "stdout": [
+                    {
+                      "text": "http://www.automationpractice.pl/index.php\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 3,
+                  "startTime": "2025-12-27T13:36:22.248Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "/Users/ushasaichintha/Documents/PlaywrightTypescript/test-results/firstTest-Verify-URL-fail-firefox-retry3/test-failed-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/Users/ushasaichintha/Documents/PlaywrightTypescript/test-results/firstTest-Verify-URL-fail-firefox-retry3/video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/Users/ushasaichintha/Documents/PlaywrightTypescript/test-results/firstTest-Verify-URL-fail-firefox-retry3/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts",
+                    "column": 24,
+                    "line": 49
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "2d97cacf9e08b8e15aba-8425d8be4cdc02afb29c",
+          "file": "firstTest.spec.ts",
+          "line": 42,
+          "column": 5
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2025-12-27T13:35:26.043Z",
+    "duration": 71025.746,
+    "expected": 6,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

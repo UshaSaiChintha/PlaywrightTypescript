@@ -1,0 +1,344 @@
+<testsuites id="" name="" tests="8" failures="2" skipped="0" errors="0" time="71.025746">
+<testsuite name="firstTest.spec.ts" timestamp="2025-12-27T13:35:26.055Z" hostname="chromium" tests="4" failures="1" skipped="0" time="60.117" errors="0">
+<testcase name="title" classname="firstTest.spec.ts" time="0.001">
+</testcase>
+<testcase name="Verify page title" classname="firstTest.spec.ts" time="3.594">
+<system-out>
+<![CDATA[My Shop
+]]>
+</system-out>
+</testcase>
+<testcase name="Verify URL" classname="firstTest.spec.ts" time="3.572">
+<system-out>
+<![CDATA[http://www.automationpractice.pl/index.php
+]]>
+</system-out>
+</testcase>
+<testcase name="Verify URL fail" classname="firstTest.spec.ts" time="52.95">
+<failure message="firstTest.spec.ts:42:5 Verify URL fail" type="FAILURE">
+<![CDATA[  [chromium] › firstTest.spec.ts:42:5 › Verify URL fail ────────────────────────────────────────────
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected pattern: /automationice/
+    Received string:  "http://www.automationpractice.pl/index.php"
+    Timeout: 10000ms
+
+    Call log:
+      - Expect "toHaveURL" with timeout 10000ms
+        14 × unexpected value "http://www.automationpractice.pl/index.php"
+
+
+      47 |     console.log(url);
+      48 |
+    > 49 |     await expect(page).toHaveURL(/automationice/);
+         |                        ^
+      50 | })
+        at /Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts:49:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/firstTest-Verify-URL-fail-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../test-results/firstTest-Verify-URL-fail-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../test-results/firstTest-Verify-URL-fail-chromium/error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected pattern: /automationice/
+    Received string:  "http://www.automationpractice.pl/index.php"
+    Timeout: 10000ms
+
+    Call log:
+      - Expect "toHaveURL" with timeout 10000ms
+        14 × unexpected value "http://www.automationpractice.pl/index.php"
+
+
+      47 |     console.log(url);
+      48 |
+    > 49 |     await expect(page).toHaveURL(/automationice/);
+         |                        ^
+      50 | })
+        at /Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts:49:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/firstTest-Verify-URL-fail-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../test-results/firstTest-Verify-URL-fail-chromium-retry1/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../test-results/firstTest-Verify-URL-fail-chromium-retry1/error-context.md
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected pattern: /automationice/
+    Received string:  "http://www.automationpractice.pl/index.php"
+    Timeout: 10000ms
+
+    Call log:
+      - Expect "toHaveURL" with timeout 10000ms
+        14 × unexpected value "http://www.automationpractice.pl/index.php"
+
+
+      47 |     console.log(url);
+      48 |
+    > 49 |     await expect(page).toHaveURL(/automationice/);
+         |                        ^
+      50 | })
+        at /Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts:49:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/firstTest-Verify-URL-fail-chromium-retry2/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../test-results/firstTest-Verify-URL-fail-chromium-retry2/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../test-results/firstTest-Verify-URL-fail-chromium-retry2/error-context.md
+
+    Retry #3 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected pattern: /automationice/
+    Received string:  "http://www.automationpractice.pl/index.php"
+    Timeout: 10000ms
+
+    Call log:
+      - Expect "toHaveURL" with timeout 10000ms
+        14 × unexpected value "http://www.automationpractice.pl/index.php"
+
+
+      47 |     console.log(url);
+      48 |
+    > 49 |     await expect(page).toHaveURL(/automationice/);
+         |                        ^
+      50 | })
+        at /Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts:49:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/firstTest-Verify-URL-fail-chromium-retry3/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../test-results/firstTest-Verify-URL-fail-chromium-retry3/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../test-results/firstTest-Verify-URL-fail-chromium-retry3/error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[http://www.automationpractice.pl/index.php
+
+[[ATTACHMENT|test-results/firstTest-Verify-URL-fail-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|test-results/firstTest-Verify-URL-fail-chromium/video.webm]]
+
+[[ATTACHMENT|test-results/firstTest-Verify-URL-fail-chromium/error-context.md]]
+http://www.automationpractice.pl/index.php
+
+[[ATTACHMENT|test-results/firstTest-Verify-URL-fail-chromium-retry1/test-failed-1.png]]
+
+[[ATTACHMENT|test-results/firstTest-Verify-URL-fail-chromium-retry1/video.webm]]
+
+[[ATTACHMENT|test-results/firstTest-Verify-URL-fail-chromium-retry1/error-context.md]]
+http://www.automationpractice.pl/index.php
+
+[[ATTACHMENT|test-results/firstTest-Verify-URL-fail-chromium-retry2/test-failed-1.png]]
+
+[[ATTACHMENT|test-results/firstTest-Verify-URL-fail-chromium-retry2/video.webm]]
+
+[[ATTACHMENT|test-results/firstTest-Verify-URL-fail-chromium-retry2/error-context.md]]
+http://www.automationpractice.pl/index.php
+
+[[ATTACHMENT|test-results/firstTest-Verify-URL-fail-chromium-retry3/test-failed-1.png]]
+
+[[ATTACHMENT|test-results/firstTest-Verify-URL-fail-chromium-retry3/video.webm]]
+
+[[ATTACHMENT|test-results/firstTest-Verify-URL-fail-chromium-retry3/error-context.md]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="firstTest.spec.ts" timestamp="2025-12-27T13:35:26.055Z" hostname="firefox" tests="4" failures="1" skipped="0" time="60.86" errors="0">
+<testcase name="title" classname="firstTest.spec.ts" time="0.001">
+</testcase>
+<testcase name="Verify page title" classname="firstTest.spec.ts" time="3.552">
+<system-out>
+<![CDATA[My Shop
+]]>
+</system-out>
+</testcase>
+<testcase name="Verify URL" classname="firstTest.spec.ts" time="3.111">
+<system-out>
+<![CDATA[http://www.automationpractice.pl/index.php
+]]>
+</system-out>
+</testcase>
+<testcase name="Verify URL fail" classname="firstTest.spec.ts" time="54.196">
+<failure message="firstTest.spec.ts:42:5 Verify URL fail" type="FAILURE">
+<![CDATA[  [firefox] › firstTest.spec.ts:42:5 › Verify URL fail ─────────────────────────────────────────────
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected pattern: /automationice/
+    Received string:  "http://www.automationpractice.pl/index.php"
+    Timeout: 10000ms
+
+    Call log:
+      - Expect "toHaveURL" with timeout 10000ms
+        14 × unexpected value "http://www.automationpractice.pl/index.php"
+
+
+      47 |     console.log(url);
+      48 |
+    > 49 |     await expect(page).toHaveURL(/automationice/);
+         |                        ^
+      50 | })
+        at /Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts:49:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/firstTest-Verify-URL-fail-firefox/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../test-results/firstTest-Verify-URL-fail-firefox/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../test-results/firstTest-Verify-URL-fail-firefox/error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected pattern: /automationice/
+    Received string:  "http://www.automationpractice.pl/index.php"
+    Timeout: 10000ms
+
+    Call log:
+      - Expect "toHaveURL" with timeout 10000ms
+        14 × unexpected value "http://www.automationpractice.pl/index.php"
+
+
+      47 |     console.log(url);
+      48 |
+    > 49 |     await expect(page).toHaveURL(/automationice/);
+         |                        ^
+      50 | })
+        at /Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts:49:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/firstTest-Verify-URL-fail-firefox-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../test-results/firstTest-Verify-URL-fail-firefox-retry1/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../test-results/firstTest-Verify-URL-fail-firefox-retry1/error-context.md
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected pattern: /automationice/
+    Received string:  "http://www.automationpractice.pl/index.php"
+    Timeout: 10000ms
+
+    Call log:
+      - Expect "toHaveURL" with timeout 10000ms
+        14 × unexpected value "http://www.automationpractice.pl/index.php"
+
+
+      47 |     console.log(url);
+      48 |
+    > 49 |     await expect(page).toHaveURL(/automationice/);
+         |                        ^
+      50 | })
+        at /Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts:49:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/firstTest-Verify-URL-fail-firefox-retry2/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../test-results/firstTest-Verify-URL-fail-firefox-retry2/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../test-results/firstTest-Verify-URL-fail-firefox-retry2/error-context.md
+
+    Retry #3 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected pattern: /automationice/
+    Received string:  "http://www.automationpractice.pl/index.php"
+    Timeout: 10000ms
+
+    Call log:
+      - Expect "toHaveURL" with timeout 10000ms
+        14 × unexpected value "http://www.automationpractice.pl/index.php"
+
+
+      47 |     console.log(url);
+      48 |
+    > 49 |     await expect(page).toHaveURL(/automationice/);
+         |                        ^
+      50 | })
+        at /Users/ushasaichintha/Documents/PlaywrightTypescript/tests/firstTest.spec.ts:49:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/firstTest-Verify-URL-fail-firefox-retry3/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../test-results/firstTest-Verify-URL-fail-firefox-retry3/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../test-results/firstTest-Verify-URL-fail-firefox-retry3/error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[http://www.automationpractice.pl/index.php
+
+[[ATTACHMENT|test-results/firstTest-Verify-URL-fail-firefox/test-failed-1.png]]
+
+[[ATTACHMENT|test-results/firstTest-Verify-URL-fail-firefox/video.webm]]
+
+[[ATTACHMENT|test-results/firstTest-Verify-URL-fail-firefox/error-context.md]]
+http://www.automationpractice.pl/index.php
+
+[[ATTACHMENT|test-results/firstTest-Verify-URL-fail-firefox-retry1/test-failed-1.png]]
+
+[[ATTACHMENT|test-results/firstTest-Verify-URL-fail-firefox-retry1/video.webm]]
+
+[[ATTACHMENT|test-results/firstTest-Verify-URL-fail-firefox-retry1/error-context.md]]
+http://www.automationpractice.pl/index.php
+
+[[ATTACHMENT|test-results/firstTest-Verify-URL-fail-firefox-retry2/test-failed-1.png]]
+
+[[ATTACHMENT|test-results/firstTest-Verify-URL-fail-firefox-retry2/video.webm]]
+
+[[ATTACHMENT|test-results/firstTest-Verify-URL-fail-firefox-retry2/error-context.md]]
+http://www.automationpractice.pl/index.php
+
+[[ATTACHMENT|test-results/firstTest-Verify-URL-fail-firefox-retry3/test-failed-1.png]]
+
+[[ATTACHMENT|test-results/firstTest-Verify-URL-fail-firefox-retry3/video.webm]]
+
+[[ATTACHMENT|test-results/firstTest-Verify-URL-fail-firefox-retry3/error-context.md]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

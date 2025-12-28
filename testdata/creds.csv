@@ -1,0 +1,6 @@
+email,password,expected
+user1@test.com,Password123,success
+user2@test.com,Password123,success
+admin@test.com,Admin@123,success
+locked@test.com,Password123,error
+invalid@test.com,WrongPass,error

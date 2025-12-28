@@ -1,0 +1,27 @@
+[
+    {
+      "email": "user1@test.com",
+      "password": "Password123",
+      "expected": "success"
+    },
+    {
+      "email": "user2@test.com",
+      "password": "Password123",
+      "expected": "success"
+    },
+    {
+      "email": "admin@test.com",
+      "password": "Admin@123",
+      "expected": "success"
+    },
+    {
+      "email": "locked@test.com",
+      "password": "Password123",
+      "expected": "error"
+    },
+    {
+      "email": "invalid@test.com",
+      "password": "WrongPass",
+      "expected": "error"
+    }
+  ]
